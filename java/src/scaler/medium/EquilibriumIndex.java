@@ -19,12 +19,7 @@ public class EquilibriumIndex {
         }
 
         for (int i = 0; i < n; i++) {
-            System.out.println("Total Sum : " + totalSum);
-            System.out.println("Left Sum : " + leftSum);
-            
             long rightSum = totalSum - leftSum - arr[i];
-            System.out.println("Right Sum : " + rightSum);
-            System.err.println("--------------------\n");
             if (leftSum == rightSum) {
                 return i;
             }
